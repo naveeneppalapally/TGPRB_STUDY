@@ -43573,307 +43573,307 @@
       "status": "written"
     },
     "2341730": {
-      "at": "2026-12-14T16:13:11.681480+00:00",
+      "at": "2026-12-15T20:47:46.918533+00:00",
       "detail": "Gemini extraction failed after retries; source remains retryable",
       "status": "retryable"
     },
     "2341733": {
-      "at": "2026-12-14T16:13:19.473710+00:00",
+      "at": "2026-12-15T20:47:54.558099+00:00",
       "detail": "Gemini extraction failed after retries; source remains retryable",
       "status": "retryable"
     },
     "2341736": {
-      "at": "2026-12-14T16:13:50.354338+00:00",
+      "at": "2026-12-15T20:48:23.834284+00:00",
       "detail": "Gemini extraction failed after retries; source remains retryable",
       "status": "retryable"
     },
     "2341737": {
-      "at": "2026-12-14T16:14:33.884820+00:00",
+      "at": "2026-12-15T20:49:05.890102+00:00",
       "detail": "Gemini extraction failed after retries; source remains retryable",
       "status": "retryable"
     },
     "2341750": {
-      "at": "2026-12-14T16:12:35.957800+00:00",
+      "at": "2026-12-15T20:47:11.902196+00:00",
       "detail": "Gemini extraction failed after retries; source remains retryable",
       "status": "retryable"
     },
     "2341791": {
-      "at": "2026-12-14T16:13:09.327165+00:00",
+      "at": "2026-12-15T20:47:42.893483+00:00",
       "detail": "Gemini extraction failed after retries; source remains retryable",
       "status": "retryable"
     },
     "2341792": {
-      "at": "2026-12-14T16:12:22.276372+00:00",
+      "at": "2026-12-15T20:46:58.528439+00:00",
       "detail": "Gemini extraction failed after retries; source remains retryable",
       "status": "retryable"
     },
     "2341794": {
-      "at": "2026-12-14T16:14:13.979934+00:00",
+      "at": "2026-12-15T20:48:46.454341+00:00",
       "detail": "Gemini extraction failed after retries; source remains retryable",
       "status": "retryable"
     },
     "2341811": {
-      "at": "2026-12-14T16:12:52.025406+00:00",
+      "at": "2026-12-15T20:47:28.173631+00:00",
       "detail": "Gemini extraction failed after retries; source remains retryable",
       "status": "retryable"
     },
     "2341812": {
-      "at": "2026-12-14T16:12:14.750831+00:00",
+      "at": "2026-12-15T20:46:51.110973+00:00",
       "detail": "Gemini extraction failed after retries; source remains retryable",
       "status": "retryable"
     },
     "2341841": {
-      "at": "2026-12-14T16:12:19.546434+00:00",
+      "at": "2026-12-15T20:46:55.950945+00:00",
       "detail": "Gemini extraction failed after retries; source remains retryable",
       "status": "retryable"
     },
     "2341846": {
-      "at": "2026-12-14T16:12:17.214057+00:00",
+      "at": "2026-12-15T20:46:53.418598+00:00",
       "detail": "Gemini extraction failed after retries; source remains retryable",
       "status": "retryable"
     },
     "2341853": {
-      "at": "2026-12-14T16:13:47.738976+00:00",
+      "at": "2026-12-15T20:48:21.559953+00:00",
       "detail": "Gemini extraction failed after retries; source remains retryable",
       "status": "retryable"
     },
     "2341877": {
-      "at": "2026-12-14T16:12:25.037096+00:00",
+      "at": "2026-12-15T20:47:01.447251+00:00",
       "detail": "Gemini extraction failed after retries; source remains retryable",
       "status": "retryable"
     },
     "2341878": {
-      "at": "2026-12-14T16:12:46.838341+00:00",
+      "at": "2026-12-15T20:47:22.693549+00:00",
       "detail": "Gemini extraction failed after retries; source remains retryable",
       "status": "retryable"
     },
     "2341892": {
-      "at": "2026-12-14T16:14:39.410897+00:00",
+      "at": "2026-12-15T20:49:13.207954+00:00",
       "detail": "Gemini extraction failed after retries; source remains retryable",
       "status": "retryable"
     },
     "2341895": {
-      "at": "2026-12-14T16:13:45.195023+00:00",
+      "at": "2026-12-15T20:48:19.258835+00:00",
       "detail": "Gemini extraction failed after retries; source remains retryable",
       "status": "retryable"
     },
     "2341899": {
-      "at": "2026-12-14T16:14:31.337385+00:00",
+      "at": "2026-12-15T20:49:03.387127+00:00",
       "detail": "Gemini extraction failed after retries; source remains retryable",
       "status": "retryable"
     },
     "2341919": {
-      "at": "2026-12-14T16:13:41.731654+00:00",
+      "at": "2026-12-15T20:48:16.755291+00:00",
       "detail": "Gemini extraction failed after retries; source remains retryable",
       "status": "retryable"
     },
     "2341929": {
-      "at": "2026-12-14T16:14:28.924861+00:00",
+      "at": "2026-12-15T20:49:01.137628+00:00",
       "detail": "Gemini extraction failed after retries; source remains retryable",
       "status": "retryable"
     },
     "2341931": {
-      "at": "2026-12-14T16:14:05.930610+00:00",
+      "at": "2026-12-15T20:48:39.287818+00:00",
       "detail": "Gemini extraction failed after retries; source remains retryable",
       "status": "retryable"
     },
     "2341937": {
-      "at": "2026-12-14T16:12:09.780803+00:00",
+      "at": "2026-12-15T20:46:46.115222+00:00",
       "detail": "Gemini extraction failed after retries; source remains retryable",
       "status": "retryable"
     },
     "2341960": {
-      "at": "2026-12-14T16:14:37.018605+00:00",
+      "at": "2026-12-15T20:49:10.462280+00:00",
       "detail": "Gemini extraction failed after retries; source remains retryable",
       "status": "retryable"
     },
     "2341965": {
-      "at": "2026-12-14T16:13:17.091989+00:00",
+      "at": "2026-12-15T20:47:52.360575+00:00",
       "detail": "Gemini extraction failed after retries; source remains retryable",
       "status": "retryable"
     },
     "2341972": {
-      "at": "2026-12-14T16:13:55.626762+00:00",
+      "at": "2026-12-15T20:48:29.196413+00:00",
       "detail": "Gemini extraction failed after retries; source remains retryable",
       "status": "retryable"
     },
     "2341975": {
-      "at": "2026-12-14T16:12:57.772982+00:00",
+      "at": "2026-12-15T20:47:32.784245+00:00",
       "detail": "Gemini extraction failed after retries; source remains retryable",
       "status": "retryable"
     },
     "2341976": {
-      "at": "2026-12-14T16:12:41.283722+00:00",
+      "at": "2026-12-15T20:47:17.290242+00:00",
       "detail": "Gemini extraction failed after retries; source remains retryable",
       "status": "retryable"
     },
     "2341985": {
-      "at": "2026-12-14T16:12:49.440193+00:00",
+      "at": "2026-12-15T20:47:25.477784+00:00",
       "detail": "Gemini extraction failed after retries; source remains retryable",
       "status": "retryable"
     },
     "2342002": {
-      "at": "2026-12-14T16:13:38.259494+00:00",
+      "at": "2026-12-15T20:48:13.133029+00:00",
       "detail": "Gemini extraction failed after retries; source remains retryable",
       "status": "retryable"
     },
     "2342011": {
-      "at": "2026-12-14T16:14:21.150483+00:00",
+      "at": "2026-12-15T20:48:53.704934+00:00",
       "detail": "Gemini extraction failed after retries; source remains retryable",
       "status": "retryable"
     },
     "2342012": {
-      "at": "2026-12-14T16:14:18.747690+00:00",
+      "at": "2026-12-15T20:48:51.549534+00:00",
       "detail": "Gemini extraction failed after retries; source remains retryable",
       "status": "retryable"
     },
     "2342029": {
-      "at": "2026-12-14T16:13:14.295602+00:00",
+      "at": "2026-12-15T20:47:49.914988+00:00",
       "detail": "Gemini extraction failed after retries; source remains retryable",
       "status": "retryable"
     },
     "2342033": {
-      "at": "2026-12-14T16:12:30.664530+00:00",
+      "at": "2026-12-15T20:47:06.971308+00:00",
       "detail": "Gemini extraction failed after retries; source remains retryable",
       "status": "retryable"
     },
     "2342051": {
-      "at": "2026-12-14T16:13:58.337860+00:00",
+      "at": "2026-12-15T20:48:31.428487+00:00",
       "detail": "Gemini extraction failed after retries; source remains retryable",
       "status": "retryable"
     },
     "2342065": {
-      "at": "2026-12-14T16:14:26.424334+00:00",
+      "at": "2026-12-15T20:48:58.616130+00:00",
       "detail": "Gemini extraction failed after retries; source remains retryable",
       "status": "retryable"
     },
     "2342080": {
-      "at": "2026-12-14T16:12:12.284851+00:00",
+      "at": "2026-12-15T20:46:48.558641+00:00",
       "detail": "Gemini extraction failed after retries; source remains retryable",
       "status": "retryable"
     },
     "2342087": {
-      "at": "2026-12-14T16:13:22.026600+00:00",
+      "at": "2026-12-15T20:47:56.967205+00:00",
       "detail": "Gemini extraction failed after retries; source remains retryable",
       "status": "retryable"
     },
     "2342088": {
-      "at": "2026-12-14T16:14:16.443229+00:00",
+      "at": "2026-12-15T20:48:48.764281+00:00",
       "detail": "Gemini extraction failed after retries; source remains retryable",
       "status": "retryable"
     },
     "2342093": {
-      "at": "2026-12-14T16:12:28.276257+00:00",
+      "at": "2026-12-15T20:47:04.277717+00:00",
       "detail": "Gemini extraction failed after retries; source remains retryable",
       "status": "retryable"
     },
     "2342098": {
-      "at": "2026-12-14T16:14:03.061953+00:00",
+      "at": "2026-12-15T20:48:36.930086+00:00",
       "detail": "Gemini extraction failed after retries; source remains retryable",
       "status": "retryable"
     },
     "2342109": {
-      "at": "2026-12-14T16:13:35.636895+00:00",
+      "at": "2026-12-15T20:48:10.768659+00:00",
       "detail": "Gemini extraction failed after retries; source remains retryable",
       "status": "retryable"
     },
     "2342122": {
-      "at": "2026-12-14T16:14:11.398677+00:00",
+      "at": "2026-12-15T20:48:44.054827+00:00",
       "detail": "Gemini extraction failed after retries; source remains retryable",
       "status": "retryable"
     },
     "2342156": {
-      "at": "2026-12-14T16:14:00.682243+00:00",
+      "at": "2026-12-15T20:48:33.614033+00:00",
       "detail": "Gemini extraction failed after retries; source remains retryable",
       "status": "retryable"
     },
     "2342160": {
-      "at": "2026-12-14T16:13:06.994316+00:00",
+      "at": "2026-12-15T20:47:40.497388+00:00",
       "detail": "Gemini extraction failed after retries; source remains retryable",
       "status": "retryable"
     },
     "2342175": {
-      "at": "2026-12-14T16:12:07.260473+00:00",
+      "at": "2026-12-15T20:46:43.678295+00:00",
       "detail": "Gemini extraction failed after retries; source remains retryable",
       "status": "retryable"
     },
     "2342181": {
-      "at": "2026-12-14T16:12:38.867856+00:00",
+      "at": "2026-12-15T20:47:14.743827+00:00",
       "detail": "Gemini extraction failed after retries; source remains retryable",
       "status": "retryable"
     },
     "2342186": {
-      "at": "2026-12-14T16:13:52.995503+00:00",
+      "at": "2026-12-15T20:48:26.334638+00:00",
       "detail": "Gemini extraction failed after retries; source remains retryable",
       "status": "retryable"
     },
     "2342192": {
-      "at": "2026-12-14T16:14:44.960614+00:00",
+      "at": "2026-12-15T20:49:18.172706+00:00",
       "detail": "Gemini extraction failed after retries; source remains retryable",
       "status": "retryable"
     },
     "2342194": {
-      "at": "2026-12-14T16:13:32.880107+00:00",
+      "at": "2026-12-15T20:48:08.173064+00:00",
       "detail": "Gemini extraction failed after retries; source remains retryable",
       "status": "retryable"
     },
     "2342197": {
-      "at": "2026-12-14T16:13:29.850773+00:00",
+      "at": "2026-12-15T20:48:04.559390+00:00",
       "detail": "Gemini extraction failed after retries; source remains retryable",
       "status": "retryable"
     },
     "2342198": {
-      "at": "2026-12-14T16:12:03.988708+00:00",
+      "at": "2026-12-15T20:46:41.334983+00:00",
       "detail": "Gemini extraction failed after retries; source remains retryable",
       "status": "retryable"
     },
     "2342200": {
-      "at": "2026-12-14T16:13:04.106796+00:00",
+      "at": "2026-12-15T20:47:37.819037+00:00",
       "detail": "Gemini extraction failed after retries; source remains retryable",
       "status": "retryable"
     },
     "2342206": {
-      "at": "2026-12-14T16:13:27.665662+00:00",
+      "at": "2026-12-15T20:48:02.059393+00:00",
       "detail": "Gemini extraction failed after retries; source remains retryable",
       "status": "retryable"
     },
     "2342207": {
-      "at": "2026-12-14T16:13:01.222818+00:00",
+      "at": "2026-12-15T20:47:35.236747+00:00",
       "detail": "Gemini extraction failed after retries; source remains retryable",
       "status": "retryable"
     },
     "2342209": {
-      "at": "2026-12-14T16:14:23.817532+00:00",
+      "at": "2026-12-15T20:48:56.110620+00:00",
       "detail": "Gemini extraction failed after retries; source remains retryable",
       "status": "retryable"
     },
     "2342210": {
-      "at": "2026-12-14T16:12:44.028766+00:00",
+      "at": "2026-12-15T20:47:20.019283+00:00",
       "detail": "Gemini extraction failed after retries; source remains retryable",
       "status": "retryable"
     },
     "2342215": {
-      "at": "2026-12-14T16:13:25.117408+00:00",
+      "at": "2026-12-15T20:47:59.675404+00:00",
       "detail": "Gemini extraction failed after retries; source remains retryable",
       "status": "retryable"
     },
     "2342219": {
-      "at": "2026-12-14T16:12:33.430331+00:00",
+      "at": "2026-12-15T20:47:09.258132+00:00",
       "detail": "Gemini extraction failed after retries; source remains retryable",
       "status": "retryable"
     },
     "2342239": {
-      "at": "2026-12-14T16:12:54.860901+00:00",
+      "at": "2026-12-15T20:47:30.412499+00:00",
       "detail": "Gemini extraction failed after retries; source remains retryable",
       "status": "retryable"
     },
     "2342416": {
-      "at": "2026-12-14T16:14:08.646078+00:00",
+      "at": "2026-12-15T20:48:41.708202+00:00",
       "detail": "Gemini extraction failed after retries; source remains retryable",
       "status": "retryable"
     },
     "2344495": {
-      "at": "2026-12-14T16:14:42.313616+00:00",
+      "at": "2026-12-15T20:49:15.689272+00:00",
       "detail": "Gemini extraction failed after retries; source remains retryable",
       "status": "retryable"
     }
